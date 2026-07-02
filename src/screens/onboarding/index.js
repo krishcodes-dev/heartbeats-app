@@ -1,0 +1,10 @@
+export { default as Splash } from './Splash';
+export { default as Welcome } from './Welcome';
+export { default as WelcomeToHeartBeats } from './WelcomeToHeartBeats';
+export { default as WhatsYourName } from './WhatsYourName';
+export { default as PhoneNumber } from './PhoneNumber';
+export { default as OtpVerification } from './OtpVerification';
+export { default as PersonalInformation } from './PersonalInformation';
+export { default as EmergencyContact } from './EmergencyContact';
+export { default as AlmostReady } from './AlmostReady';
+export { default as AccountReady } from './AccountReady';
